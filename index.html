@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRM Mini Project</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f9;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: #2c3e50;
+      color: white;
+    }
+
+    .btn {
+      background: #27ae60;
+      color: white;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #219150;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Customer Relationship Management System</h1>
+</header>
+
+<nav>
+  <a href="#">Dashboard</a>
+  <a href="#">Customers</a>
+  <a href="#">Sales</a>
+  <a href="#">Reports</a>
+</nav>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Customer List</h2>
+    <table>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Status</th>
+      </tr>
+      <tr><td>1</td><td>John Doe</td><td>john@email.com</td><td>Active</td></tr>
+      <tr><td>2</td><td>Jane Smith</td><td>jane@email.com</td><td>Inactive</td></tr>
+      <tr><td>3</td><td>Michael Brown</td><td>michael@email.com</td><td>Active</td></tr>
+      <tr><td>4</td><td>Emily Davis</td><td>emily@email.com</td><td>Active</td></tr>
+      <tr><td>5</td><td>William Johnson</td><td>william@email.com</td><td>Inactive</td></tr>
+      <tr><td>6</td><td>Olivia Wilson</td><td>olivia@email.com</td><td>Active</td></tr>
+      <tr><td>7</td><td>James Anderson</td><td>james@email.com</td><td>Active</td></tr>
+      <tr><td>8</td><td>Sophia Thomas</td><td>sophia@email.com</td><td>Inactive</td></tr>
+      <tr><td>9</td><td>Daniel Taylor</td><td>daniel@email.com</td><td>Active</td></tr>
+      <tr><td>10</td><td>Isabella Moore</td><td>isabella@email.com</td><td>Active</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Add New Customer</h2>
+    <form>
+      <input type="text" placeholder="Customer Name" required><br><br>
+      <input type="email" placeholder="Email" required><br><br>
+      <select>
+        <option>Active</option>
+        <option>Inactive</option>
+      </select><br><br>
+      <button class="btn">Add Customer</button>
+    </form>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 CRM Mini Project</p>
+</footer>
+
+</body>
+</html>
